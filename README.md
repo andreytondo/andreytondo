@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0d1117,100:30363d&section=header&text=Andrey%20Tondo&fontColor=e6edf3&fontSize=40&fontAlignY=38&animation=fadeIn" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=640&lines=Full-stack+web+developer;Angular+%2B+Spring+Boot+%2F+Quarkus;Self-hosting+tudo+no+meu+homelab;Autentica%C3%A7%C3%A3o+OIDC+na+veia;Sempre+aprendendo%2C+sempre+entregando" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=8B949E&center=true&vCenter=true&width=700&lines=Desenvolvedor+full+stack+%40+CI%26T;Ex-Arquiteto+de+Software+%40+IDS;Java+%C2%B7+Spring+Boot+%C2%B7+Angular+%C2%B7+React%2FNext.js;Microsservi%C3%A7os%2C+containers+e+CI%2FCD;Homelab+com+Docker+Swarm+%2B+Traefik" alt="typing" />
 </a>
 
 <br/>
@@ -20,11 +20,22 @@
 
 ### 👋 Sobre mim
 
-- 💻 Desenvolvedor full-stack: **Angular / TypeScript** no front, **Java + Spring Boot / Quarkus + Hibernate** no back
-- 🎓 Estudante na **UTFPR** (Universidade Tecnológica Federal do Paraná)
-- 🔐 Fuçando em autenticação (**OIDC**, tokens, Keycloak), containers e **homelab**
-- 🧪 Criando minha própria linguagem ([declang](https://github.com/andreytondo/declang)) só pra entender como as coisas funcionam por dentro
-- 🏠 Meu homelab roda mais serviço do que eu admito em público
+Desenvolvedor full stack com experiência em **arquitetura de software**. Construo aplicações web robustas e escaláveis, de microsserviços a stacks conteinerizadas e automação, transformando problemas complexos em soluções confiáveis e fáceis de manter.
+
+- 🏗️ Comecei como dev full stack na **IDS Software** e fui promovido a **Arquiteto de Software**: liderei decisões de arquitetura, defini boas práticas e orientei equipes
+- 🚀 Hoje sou **Desenvolvedor Full Stack na CI&T**
+- 🎓 Tecnólogo em Análise e Desenvolvimento de Sistemas pela **UTFPR**
+- 🏠 Mantenho um homelab com Docker Swarm, Traefik e CI/CD próprio
+- 🌎 Inglês fluente
+
+### 💼 Trajetória
+
+| Período | Onde | O quê |
+|---|---|---|
+| mar/2026 → hoje | **CI&T** | Desenvolvedor Full Stack |
+| jan/2025 → mar/2026 | **IDS Software** | **Arquiteto de Software**: estratégia de arquitetura, boas práticas e mentoria de equipes |
+| jun/2022 → dez/2024 | **IDS Software** | Desenvolvedor Full Stack: aplicações end-to-end, do front ao back |
+| 2023 → 2025 | **UTFPR** | Tecnólogo em Análise e Desenvolvimento de Sistemas |
 
 ### 🛠️ Stack
 
@@ -32,6 +43,9 @@
 
 <img title="TypeScript" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
 <img title="Angular" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" />
+<img title="React" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
+<img title="Next.js" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
+<img title="Tailwind CSS" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />
 <img title="RxJS" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rxjs/rxjs-original.svg" />
 <img title="Java" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
 <img title="Spring Boot" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
@@ -39,8 +53,9 @@
 <img title="Hibernate" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hibernate/hibernate-original.svg" />
 <img title="Maven" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" />
 <img title="PostgreSQL" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-<img title="Keycloak" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keycloak/keycloak-original.svg" />
+<img title="RabbitMQ" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" />
 <img title="Docker" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
+<img title="Traefik" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/traefikproxy/traefikproxy-original.svg" />
 <img title="Nginx" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" />
 <img title="Linux" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
 <img title="GitHub Actions" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" />
@@ -48,7 +63,6 @@
 <img title="AWS" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
 <img title="Google Cloud" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" />
 <img title="Git" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-<img title="C" width="40" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
 
 </div>
 
@@ -57,16 +71,18 @@
 
 | Área | Tecnologias |
 |---|---|
-| **Front-end** | Angular, TypeScript, RxJS |
-| **Back-end** | Java, Spring Boot, Quarkus, Hibernate/JPA, Maven |
-| **Dados** | PostgreSQL |
-| **Auth** | OIDC, OAuth2, Keycloak, JWT |
-| **Infra / DevOps** | Docker, Nginx, Linux, GitHub Actions, Jenkins, AWS, Google Cloud |
-| **Outros** | Git, C |
+| **Front-end** | Angular, React, Next.js, TypeScript, RxJS, Tailwind CSS, PrimeNG |
+| **Back-end** | Java, Spring Boot, Quarkus, Hibernate/JPA, Spring Security, JWT, Maven |
+| **Dados e mensageria** | PostgreSQL, RabbitMQ, MinIO |
+| **Auth** | OIDC / OAuth2, JWT |
+| **Infra / DevOps** | Docker, Docker Swarm, Traefik, Nginx, CI/CD (GitHub Actions, Jenkins), Linux, AWS, Google Cloud |
+| **Arquitetura** | Microsserviços, decisões arquiteturais, boas práticas e mentoria técnica |
 
 </details>
 
-### 🚀 Projetos em destaque
+### 🚀 Projetos
+
+Além dos repositórios abaixo, também construí o **Delfos** (RAG com IA para documentos corporativos) e o **Caçambeiro** (SaaS para locadoras de caçamba).
 
 <div align="center">
 
@@ -74,48 +90,53 @@
 <tr>
 <td width="50%" valign="top">
 
-### [oidc-suite](https://github.com/andreytondo/oidc-suite)
-Suíte OIDC: auth, tokens e fluxos de login
+#### [DAINF Labs](https://github.com/andreytondo/od46s)
 
-![stars](https://img.shields.io/github/stars/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117) ![last commit](https://img.shields.io/github/last-commit/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117) ![lang](https://img.shields.io/github/languages/top/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117)
+Sistema de inventário e gestão de laboratórios do Departamento de Informática da UTFPR. **Spring Boot 3 (Java 21)** + **Angular 20 / PrimeNG / Tailwind 4**, PostgreSQL, storage de arquivos com MinIO, autenticação JWT com Spring Security, e-mails transacionais e deploy via Docker Compose + Jenkins.
 
-</td>
-<td width="50%" valign="top">
-
-### [od46s](https://github.com/andreytondo/od46s)
-Projeto novo, vale dar uma olhada
-
-![stars](https://img.shields.io/github/stars/andreytondo/od46s?style=flat-square&color=30363d&labelColor=0d1117) ![last commit](https://img.shields.io/github/last-commit/andreytondo/od46s?style=flat-square&color=30363d&labelColor=0d1117) ![lang](https://img.shields.io/github/languages/top/andreytondo/od46s?style=flat-square&color=30363d&labelColor=0d1117)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [declang](https://github.com/andreytondo/declang)
-Linguagem declarativa feita do zero
-
-![stars](https://img.shields.io/github/stars/andreytondo/declang?style=flat-square&color=30363d&labelColor=0d1117) ![last commit](https://img.shields.io/github/last-commit/andreytondo/declang?style=flat-square&color=30363d&labelColor=0d1117) ![lang](https://img.shields.io/github/languages/top/andreytondo/declang?style=flat-square&color=30363d&labelColor=0d1117)
+![last commit](https://img.shields.io/github/last-commit/andreytondo/od46s?style=flat-square&color=30363d&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/andreytondo/od46s?style=flat-square&color=30363d&labelColor=0d1117)
 
 </td>
 <td width="50%" valign="top">
 
-### [kanby](https://github.com/andreytondo/kanby)
-Kanban pra organizar a vida
+#### [oidc-suite](https://github.com/andreytondo/oidc-suite)
 
-![stars](https://img.shields.io/github/stars/andreytondo/kanby?style=flat-square&color=30363d&labelColor=0d1117) ![last commit](https://img.shields.io/github/last-commit/andreytondo/kanby?style=flat-square&color=30363d&labelColor=0d1117) ![lang](https://img.shields.io/github/languages/top/andreytondo/kanby?style=flat-square&color=30363d&labelColor=0d1117)
+Extensões **Quarkus** (estilo Quarkiverse, multi-módulo com Maven) para login OIDC: um módulo core e provedores prontos para **Google** e **Gov.br**, com testes de integração e dev mode.
+
+![last commit](https://img.shields.io/github/last-commit/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [homelab-whoami](https://github.com/andreytondo/homelab-whoami)
-Homelab: containers e serviços self-hosted
+#### [kanby](https://github.com/andreytondo/kanby)
 
-![stars](https://img.shields.io/github/stars/andreytondo/homelab-whoami?style=flat-square&color=30363d&labelColor=0d1117) ![last commit](https://img.shields.io/github/last-commit/andreytondo/homelab-whoami?style=flat-square&color=30363d&labelColor=0d1117) ![lang](https://img.shields.io/github/languages/top/andreytondo/homelab-whoami?style=flat-square&color=30363d&labelColor=0d1117)
+Kanban full-stack. API em **Quarkus** com Hibernate ORM, Flyway (migrations) e OpenAPI. Em desenvolvimento.
 
-</td></td>
+![last commit](https://img.shields.io/github/last-commit/andreytondo/kanby?style=flat-square&color=30363d&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/andreytondo/kanby?style=flat-square&color=30363d&labelColor=0d1117)
+
+</td>
+<td width="50%" valign="top">
+
+#### [declang](https://github.com/andreytondo/declang)
+
+Guia prático de **programação declarativa em Angular com RxJS**: o mesmo componente escrito de forma imperativa e declarativa, lado a lado, pra comparar.
+
+![last commit](https://img.shields.io/github/last-commit/andreytondo/declang?style=flat-square&color=30363d&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/andreytondo/declang?style=flat-square&color=30363d&labelColor=0d1117)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [homelab-whoami](https://github.com/andreytondo/homelab-whoami)
+
+Serviço de teste do meu homelab: imagem publicada no **GHCR**, stack **Docker Swarm** com **Traefik** como proxy reverso e rolling update (`start-first`).
+
+![last commit](https://img.shields.io/github/last-commit/andreytondo/homelab-whoami?style=flat-square&color=30363d&labelColor=0d1117) ![stars](https://img.shields.io/github/stars/andreytondo/homelab-whoami?style=flat-square&color=30363d&labelColor=0d1117)
+
+</td>
 </tr>
 </table>
 
@@ -124,10 +145,6 @@ Homelab: containers e serviços self-hosted
 ### 📊 Stats
 
 <div align="center">
-
-![Repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/andreytondo&query=$.public_repos&label=repos&style=flat-square&color=30363d&labelColor=0d1117&logo=github)
-![Stars](https://img.shields.io/github/stars/andreytondo?style=flat-square&color=30363d&labelColor=0d1117)
-![Commits](https://img.shields.io/github/commit-activity/y/andreytondo/oidc-suite?style=flat-square&color=30363d&labelColor=0d1117&label=oidc-suite%20commits%2Fyear)
 
 <img src="https://streak-stats.demolab.com?user=andreytondo&hide_border=true&background=0d1117&ring=8b949e&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681" alt="streak" />
 
