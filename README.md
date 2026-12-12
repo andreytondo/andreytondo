@@ -165,11 +165,11 @@ Serviço de teste do meu homelab: imagem publicada no **GHCR**, stack **Docker S
 ### ⚡ Atividade recente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#27](https://github.com/andreytondo/oidc-suite/pull/27) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-2. 💪 Opened PR [#27](https://github.com/andreytondo/oidc-suite/pull/27) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-3. 🎉 Merged PR [#26](https://github.com/andreytondo/oidc-suite/pull/26) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-4. 💪 Opened PR [#26](https://github.com/andreytondo/oidc-suite/pull/26) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-5. 🎉 Merged PR [#25](https://github.com/andreytondo/oidc-suite/pull/25) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+1. 🎉 Merged PR [#28](https://github.com/andreytondo/oidc-suite/pull/28) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+2. 💪 Opened PR [#28](https://github.com/andreytondo/oidc-suite/pull/28) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+3. 🎉 Merged PR [#27](https://github.com/andreytondo/oidc-suite/pull/27) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+4. 💪 Opened PR [#27](https://github.com/andreytondo/oidc-suite/pull/27) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+5. 🎉 Merged PR [#26](https://github.com/andreytondo/oidc-suite/pull/26) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
 <!--END_SECTION:activity-->
 
 <div align="center">
