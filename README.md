@@ -165,11 +165,11 @@ Serviço de teste do meu homelab: imagem publicada no **GHCR**, stack **Docker S
 ### ⚡ Atividade recente
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#38](https://github.com/andreytondo/oidc-suite/pull/38) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-2. 🎉 Merged PR [#37](https://github.com/andreytondo/oidc-suite/pull/37) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-3. 💪 Opened PR [#37](https://github.com/andreytondo/oidc-suite/pull/37) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-4. 🎉 Merged PR [#29](https://github.com/andreytondo/oidc-suite/pull/29) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
-5. ❌ Closed PR [#23](https://github.com/andreytondo/oidc-suite/pull/23) in [andreytondo/oidc-suite](https://github.com/andreytondo/oidc-suite)
+1. 🎉 Merged PR [#4](https://github.com/andreytondo/assiste-logo/pull/4) in [andreytondo/assiste-logo](https://github.com/andreytondo/assiste-logo)
+2. 💪 Opened PR [#4](https://github.com/andreytondo/assiste-logo/pull/4) in [andreytondo/assiste-logo](https://github.com/andreytondo/assiste-logo)
+3. 🎉 Merged PR [#3](https://github.com/andreytondo/assiste-logo/pull/3) in [andreytondo/assiste-logo](https://github.com/andreytondo/assiste-logo)
+4. 💪 Opened PR [#3](https://github.com/andreytondo/assiste-logo/pull/3) in [andreytondo/assiste-logo](https://github.com/andreytondo/assiste-logo)
+5. 🎉 Merged PR [#2](https://github.com/andreytondo/assiste-logo/pull/2) in [andreytondo/assiste-logo](https://github.com/andreytondo/assiste-logo)
 <!--END_SECTION:activity-->
 
 <div align="center">
